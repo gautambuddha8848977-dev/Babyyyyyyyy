@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Simran 🌹</title>
+
+<!-- Handwritten font -->
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: #fbf7f3;
+  font-family: 'Playfair Display', serif;
+  color: #4a2c2a;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 60px 30px;
+  line-height: 1.9;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+}
+
+p {
+  font-size: 1.15rem;
+  margin-bottom: 60px;
+}
+
+/* Flowing roses */
+.rose {
+  position: fixed;
+  top: -10%;
+  font-size: 24px;
+  opacity: 0.6;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(120vh);
+  }
+}
+
+/* Rose image space */
+.rose-image {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.rose-image img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- OPENING LINE (CHANGED) -->
+  <h1 style="font-family: 'Dancing Script', cursive;">
+    Simran,<br>
+    this rose is for you — with all my love.
+  </h1>
+
+  <p>
+    On Rose Day, people give flowers that fade with time.
+    But when I thought of you, I realized I didn’t want to give something temporary.
+    I wanted to give you words that stay, feelings that grow, and love that deepens quietly — day after day, just like us.
+  </p>
+
+  <p>
+    Every moment with you has softened my life in ways I never knew I needed.
+    You didn’t change who I am — you made me more myself.
+    With you, even silence feels warm, and even distance feels gentle.
+  </p>
+
+  <p>
+    This rose carries everything I don’t always know how to say out loud.
+    It holds my gratitude for you, my respect for you, and my promise to keep choosing you — even on ordinary days, even when life isn’t perfect.
+  </p>
+
+  <p>
+    I don’t need grand gestures to love you.
+    I just need you — your presence, your honesty, your heart beside mine.
+    That’s why this rose isn’t just a gift… it’s a reminder.
+  </p>
+
+  <p style="text-align:center; font-weight:500;">
+    Happy Rose Day, my wife 🌹<br>
+    You will always be my forever rose.
+  </p>
+
+  <!-- IMAGE PLACEHOLDER -->
+  <div class="rose-image">
+    <!-- Rename your image as: rose.jpg -->
+    <img src="rose.jpg" alt="Rose for Simran">
+  </div>
+
+</div>
+
+<!-- FLOWING ⚘️ ROSES -->
+<script>
+function createRose() {
+  const rose = document.createElement("div");
+  rose.classList.add("rose");
+  rose.innerText = "⚘️"; // CHANGED
+
+  rose.style.left = Math.random() * 100 + "vw";
+  rose.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(rose);
+
+  setTimeout(() => {
+    rose.remove();
+  }, 10000);
+}
+
+setInterval(createRose, 600);
+</script>
+
+</body>
+</html>
